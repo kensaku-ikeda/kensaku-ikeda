@@ -1,4 +1,4 @@
-![本棚、レコードとヘッドホン、ノートPC、コーヒードリッパーのイラスト](<img width="1600" height="346" alt="image" src="https://github.com/user-attachments/assets/36ee73de-1123-4287-ae3e-b1f669accba6" />)
+![本棚、レコードとヘッドホン、ノートPC、コーヒードリッパーのイラスト](header.jpg)
 
 ## 制作物
 - **[Anirack](https://kensaku-ikeda.github.io/Anirack-JS/)**：アニメ・漫画の感想を自分用に残せる記録アプリ（JavaScript / AniList API）
