@@ -1,4 +1,4 @@
-![本棚、レコードとヘッドホン、マグカップに入った犬、ノートPC、コーヒードリッパーのイラスト](header.jpg)
+![本棚、レコードとヘッドホン、ノートPC、コーヒードリッパーのイラスト](header.jpg)
 
 ## 制作物
 - **[Anirack](https://kensaku-ikeda.github.io/Anirack-JS/)**：アニメ・漫画の感想を自分用に残せる記録アプリ（JavaScript / AniList API）
