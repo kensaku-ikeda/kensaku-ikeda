@@ -1,13 +1,13 @@
 ![本棚、レコードとヘッドホン、ノートPC、コーヒードリッパーのイラスト](header.jpg)
 
 ## 制作物
-- **[Anirack](https://kensaku-ikeda.github.io/Anirack-JS/)**：アニメ・漫画の感想を自分用に残せる記録アプリ（JavaScript / AniList API）
+- **[Anirack](https://kensaku-ikeda.github.io/Anirack-JS/)**：アニメ・漫画の感想を自分用に残せる記録アプリ（JavaScript / AniList API）｜[コード](https://github.com/kensaku-ikeda/Anirack-JS)
 - **[TuneAge](https://github.com/kensaku-ikeda/tune-age)**：年齢ごとの音楽遍歴を共有できるアプリ。制作中（React / TypeScript / Tailwind CSS）
-- **[cafe-lp](https://kensaku-ikeda.github.io/cafe-lp/)**：架空のカフェのLP（HTML / CSS / JavaScript）
+- **[cafe-lp](https://kensaku-ikeda.github.io/cafe-lp/)**：架空のカフェのLP（HTML / CSS / JavaScript）｜[コード](https://github.com/kensaku-ikeda/cafe-lp)
 
 ## 開発で大切にしていること
 - AIにコードは書かせず、自分で書いて説明できるようにしています。Claude Codeは、ヒントやレビューをもらう学習のサポート役として使っています。
-- 機能ごとにIssueを立て、Pull Requestを通してマージしています。
+- AnirackとTuneAgeでは、機能ごとにIssueを立て、Pull Requestを通してマージしています。
 
 ## 使っている技術
 **制作で使用**
